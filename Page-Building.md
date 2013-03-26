@@ -6,7 +6,6 @@ A view is a JS file that lives in `hearth/media/js/views/` and exposes a functio
 
 ```javascript
 define(['l10n'], function(l10n) {
-
     var gettext = l10n.gettext;  // Trust me, do this.
 
     return function (builder) {
@@ -27,7 +26,7 @@ This is the most basic example:
 
 ```html
 {% defer (url=api('foo')) %}
-I just loaded {{ this }}.
+  I just loaded {{ this }}.
 {% end %}
 ```
 
@@ -43,13 +42,13 @@ This argument extracts a value from the returned response and reassigns the valu
 
 ```html
 {% defer (url=api('foo')) %}
-I just loaded {{ this.name }}.
+  I just loaded {{ this.name }}.
 {% end %}
 ```
 
 ```html
 {% defer (url=api('foo'), pluck='name') %}
-I just loaded {{ this }}.
+  I just loaded {{ this }}.
 {% end %}
 ```
 
@@ -63,7 +62,7 @@ This argument notes that the content returned in `this` matches the format of th
 
 ```html
 {% defer (url=api('foo'), as='app') %}
-I just loaded {{ this.name }}.
+  I just loaded {{ this.name }}.
 {% end %}
 ```
 
@@ -73,8 +72,8 @@ If `this` is a list, each of its elements is cast as the specified model. For in
 
 ```javascript
 [
-{"foo": 123},
-{"foo": 456}
+  {"foo": 123},
+  {"foo": 456}
 ]
 ```
 
@@ -96,7 +95,7 @@ This argument implies that the value that's expected to be returned by the serve
 
 ```html
 {% defer (url=api('foo'), as='app', key="zipzap") %}
-I just loaded {{ this.name }}.
+  I just loaded {{ this.name }}.
 {% end %}
 ```
 
