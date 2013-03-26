@@ -1,5 +1,9 @@
-- Soft tabs (4 space) indentation.
-- Prefer DOM methods over jQuery methods:
+- Soft tabs (4 space) indentation
+- UNIX line endings
+- UTF-8, always
+- No BOM
+- Always include a single line feed at the end of every file.
+- Prefer DOM methods over jQuery methods when DOM methods when it's clean:
   ```javascript
   document.getElementById('foo').innerHTML = 'bar';
   ```
@@ -17,3 +21,106 @@
 - Do not create global variables.
 - Use require.js to expose your code to other modules. Use events to expose your module's functionality when this isn't possible.
 - Write [JavaScript tests](https://github.com/mozilla/fireplace/tree/master/hearth/tests) whenever possible.
+
+## Best practices
+
+### Semicolons
+
+Use them, always.
+
+### Whitespace and Indentation
+
+All JS is to follow [BSD KNF](http://en.wikipedia.org/wiki/Indent_style#BSD_KNF_style):
+
+- Spaces on both sides of binary operators:
+  ```javascript
+  x + y
+  z === 3
+  a ? b : c
+  ```
+- Spaces between keywords and parenthesized groups and before curly braces:
+  ```javascript
+  if () {
+  for () {
+  switch () {
+  ```
+  ...except for functions, which have no spaces before parenthesized groups:
+  ```javascript
+  function foo() {
+  x = function() {
+  ```
+
+### Indentation
+
+If your line becomes too long, wrap it. Try to vertically match up to parentheses, or simply wrap to a second line if you can:
+
+```javascript
+// Bad
+var x = this.is.a(really.long, line.that.you[should].wrap);
+
+// Good
+var x = this.is.a(really.long,
+                  line.that.you[should].wrap);
+
+// Better
+var x = this.is.a(
+    really.long, line.that.you[should].wrap);
+```
+
+Wrapping many parameters downwards is messy. Prefer a single newline if possible:
+
+```javascript
+// Bad
+var x = this.is.a(really.long, line.that.you, should, wrap);
+
+// Worse
+var x = this.is.a(really.long,
+                  line.that.you,
+                  should,
+                  wrap);  // eww
+
+// Good
+var x = this.is.a(
+    really.long, line.that.you, should, wrap);
+```
+
+Wrap objects across multiple lines:
+
+```javascript
+// Bad
+var x = {foo: bar, this: that, zip: zap, high: low};
+
+// Good
+var x = {
+    foo: bar,
+    this: that,
+    zip: zap,
+    high: low
+};
+```
+
+### Concatenation
+
+Prefer joining a list or augmented assignment over binary concatenation:
+
+```javascript
+// Good!
+var data = [
+   'foo',
+   'foo',
+   'foo'
+].join('');
+
+var data2 = 'foo';
+data2 += 'foo';
+data2 += 'foo';
+data2 += 'foo';
+
+// :(
+var data3 = 'foo' +
+            'foo' +
+            'foo' +
+            'foo';
+```
+
+Binary concatenation is slower in all benchmarks as of writing this.
