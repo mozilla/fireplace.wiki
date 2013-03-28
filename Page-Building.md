@@ -24,7 +24,7 @@ Templates that are rendered with the builder (and only the builder) are able to 
 
 This is the most basic example:
 
-```html
+```html+django
 {% defer (url=api('foo')) %}
   I just loaded {{ this }}.
 {% end %}
@@ -40,13 +40,13 @@ Multiple arguments are available on the defer block to change its behavior.
 
 This argument extracts a value from the returned response and reassigns the value to `this`. The following two code snippets are equivalent:
 
-```html
+```html+django
 {% defer (url=api('foo')) %}
   I just loaded {{ this.name }}.
 {% end %}
 ```
 
-```html
+```html+django
 {% defer (url=api('foo'), pluck='name') %}
   I just loaded {{ this }}.
 {% end %}
@@ -60,7 +60,7 @@ When `pluck` is used, the original value of `this` is preserved in the variable 
 
 This argument notes that the content returned in `this` matches the format of the specified model. For instance:
 
-```html
+```html+django
 {% defer (url=api('foo'), as='app') %}
   I just loaded {{ this.name }}.
 {% end %}
@@ -79,7 +79,7 @@ If `this` is a list, each of its elements is cast as the specified model. For in
 
 The following code would cast each of the elements in the list as "foomodel"s.
 
-```html
+```html+django
 {% defer (url=api('foo'), as='foomodel') %}
   {% for item in this %}
     {{ item.foo }}
@@ -93,7 +93,7 @@ This argument must be paired with the `as` argument.
 
 This argument implies that the value that's expected to be returned by the server will be in the format of the model described by `as` and will be stored under the specified key. For instance, the following snippet asserts that the data returned by the server is an app with the slug `"zipzap"`.
 
-```html
+```html+django
 {% defer (url=api('foo'), as='app', key="zipzap") %}
   I just loaded {{ this.name }}.
 {% end %}
@@ -121,7 +121,7 @@ This argument facilitates continuous pagination. Specify the selector for the wr
 
 When an element matching the selector `.loadmore button` inside your template is clicked, its `data-url` attribute will be read and the defer block will re-run with that URL as the API URL. The template is re-rendered with the new (next page) content, but is not pushed to the DOM. Instead, the HTML is parsed and the element matching the selector provided to the `paginate` attribute is extracted. Its contents are then appended to the end of the corresponding element currently in the DOM. Here's a great example:
 
-```html
+```html+django
 {% defer (url=api('foo'), paginate='ul.the_list') %}
   <ul class="the_list">
     {% for result in this %}
@@ -140,7 +140,7 @@ There's enough magic here that doing what you think is right will probably get y
 
 Defer blocks are designed with the idea that the base template is rendered immediately and content asynchronously loads in over time. This means that some placeholder content or loading text is often necessary. The placeholder extension to the defer block facilitates this.
 
-```html
+```html+django
 {% defer (url=api('foo')) %}
   I just loaded {{ this.name }}.
 {% placeholder %}
@@ -158,7 +158,7 @@ If the response to the URL of the defer block is cached or the object being requ
 
 If the value of `this` (i.e.: the plucked value) would otherwise be an empty list, an alternative `{% empty %}` extension is rendered. This is useful for lists where the amount of content is unknown in advance.
 
-```html
+```html+django
 {% defer (url=api('foo')) %}
   <ul>
   {% for result in this %}
@@ -180,7 +180,7 @@ Note that if an empty is not defined, the defer block is simply run with the emp
 
 If the request to the server leads to a non-200 response (after redirects), an optional `{% except %}` extension block will be rendered instead.
 
-```html
+```html+django
 {% defer (url=api('foo')) %}
   I just loaded {{ this.name }}.
 {% except %}
@@ -223,7 +223,7 @@ builder.z('type', 'search');  // Sets `data-page-type` on the body
 
 This defines a callback for a defer block with an ID. Consider the following:
 
-```html
+```html+django
 {% defer (url=api('foo'), id='the_id') %}
   Everyone cares about when this loads.
 {% end %}
