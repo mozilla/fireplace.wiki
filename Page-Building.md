@@ -8,7 +8,7 @@ A view is a JS file that lives in `hearth/media/js/views/` and exposes a functio
 define(['l10n'], function(l10n) {
     var gettext = l10n.gettext;  // Trust me, do this.
 
-    return function (builder) {
+    return function(builder) {
         // ...
     };
 });
@@ -195,7 +195,7 @@ A default `except` template is rendered if one is not specified. The template us
 Here's the simplest possible view:
 
 ```javascript
-return function (builder) {
+return function(builder) {
     builder.start('template_name.html');
     builder.z('title', gettext('Page title'));
     builder.z('type', 'leaf');
