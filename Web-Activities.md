@@ -1,0 +1,47 @@
+The Marketplace can interact with outside apps through Web Activities. The supported activities are documented below:
+
+# Supported Web Activities
+
+## marketplace-app
+
+Launch the Marketplace at an app's detail page.
+
+```js
+var activity = new MozActivity({
+  name: "marketplace-app",
+  data: {slug: "the-slug-of-the-app"}
+});
+```
+
+## marketplace-app-rating
+
+Launch the Marketplace at an app's ratings listing page.
+
+```js
+var activity = new MozActivity({
+  name: "marketplace-app-rating",
+  data: {slug: "the-slug-of-the-app"}
+});
+```
+
+## marketplace-category
+
+Launch the Marketplace at a category listing
+
+```js
+var activity = new MozActivity({
+  name: "marketplace-category",
+  data: {slug: "the-slug-of-the-category"}
+});
+```
+
+## marketplace-search
+
+Launch the Marketplace and initiate a search for a query.
+
+```js
+var activity = new MozActivity({
+  name: "marketplace-search",
+  data: {query: "the search query"}
+});
+```
