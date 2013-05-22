@@ -1,5 +1,7 @@
 From https://marketplace.firefox.com/search/ you can include any of the following search keywords. You can also compound keywords (e.g., `:free :packaged maps` to show free packaged apps related to "maps").
 
+# Reference
+
 <dl>
 <dt><code>:packaged</code></dt>
 <dd>Return all packaged apps</dd>
