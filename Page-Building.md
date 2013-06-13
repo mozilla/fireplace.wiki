@@ -188,6 +188,8 @@ If the request to the server leads to a non-200 response (after redirects), an o
 {% end %}
 ```
 
+The variable `error` is defined in the context of an except block. This variable contains an HTTP response code (numeric) for the failure, or a falsey value if there was a non-HTTP error.
+
 A default `except` template is rendered if one is not specified. The template used is listed in `settings.fragment_error_template`.
 
 # Building a page
