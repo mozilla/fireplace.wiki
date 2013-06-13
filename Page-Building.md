@@ -136,6 +136,8 @@ When an element matching the selector `.loadmore button` inside your template is
 
 There's enough magic here that doing what you think is right will probably get you the correct result.
 
+If pagination fails (i.e.: if the request were made otherwise, the `{% except %}` block would have kicked in), a fallback template will be loaded in lieu of the content specified by `paginate`. The template is located in the setting `settings.pagination_error_template`. The error template's context is passed the variable `more_url`, which is the URL that was originally requested (and failed). This is useful for creating a "try again" button.
+
 ## Placeholders
 
 Defer blocks are designed with the idea that the base template is rendered immediately and content asynchronously loads in over time. This means that some placeholder content or loading text is often necessary. The placeholder extension to the defer block facilitates this.
