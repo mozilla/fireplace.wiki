@@ -67,7 +67,7 @@ http {
         # Conditionally handle media depending on where we are using referer (sic) header.
         location /media {
             proxy_set_header Host $host;
-            if ($http_referer ~ '^http://[^/]*?/(admin|developers|login\?to=/(reviewers|developers)|lookup|media/css/(devecosystem|devreg|gaia|mkt)|reviewers|services)') {
+            if ($http_referer ~ '^http://[^/]*?/(admin|developers|login\?to=/(reviewers|developers)|lookup|media/css/(ecosystem|devreg|gaia|mkt)|reviewers|services)') {
                 proxy_pass http://zamboni;
                 break;
             }
