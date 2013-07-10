@@ -49,7 +49,7 @@ http {
         }
 
         # Conditionally pass Zamboni urls to Zamboni.
-        location  ~ '^/(admin|api|developers|jsi18n\.js|login|logout|lookup|reviewers|services|tmp)' {
+        location  ~ '^/(admin|addons|api|developers|jsi18n\.js|login|logout|lookup|reviewers|services|tmp)' {
             proxy_pass http://zamboni;
             proxy_set_header Host $host;
         }
@@ -57,7 +57,7 @@ http {
         # Conditionally handle /users for both Zamboni and Fireplace.
         location /users {
             proxy_set_header Host $host;
-            if ($http_referer ~ '^http://[^/]*?/(developers|reviewers|login\?to=/(reviewers|developers))') {
+            if ($http_referer ~ '^http://[^/]*?/(developers|reviewers|login\?to=/(admin|reviewers|developers))') {
                 proxy_pass http://zamboni;
                 break;
             }
@@ -67,7 +67,7 @@ http {
         # Conditionally handle media depending on where we are using referer (sic) header.
         location /media {
             proxy_set_header Host $host;
-            if ($http_referer ~ '^http://[^/]*?/(admin|developers|login\?to=/(reviewers|developers)|lookup|media/css/(ecosystem|devreg|gaia|mkt)|reviewers|services)') {
+            if ($http_referer ~ '^http://[^/]*?/(admin|developers|login\?to=/(admin|reviewers|developers)|lookup|media/css/(ecosystem|devreg|gaia|mkt)|reviewers|services)') {
                 proxy_pass http://zamboni;
                 break;
             }
