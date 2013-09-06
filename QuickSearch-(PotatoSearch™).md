@@ -3,6 +3,14 @@ From https://marketplace.firefox.com/search/ you can include any of the followin
 # Reference
 
 <dl>
+<dt><code>:desktop</code></dt>
+<dd>Return all apps compatible on desktop</dd>
+<dt><code>:mobile</code></dt>
+<dd>Return all apps compatible on Firefox for Android phones</dd>
+<dt><code>:tablet</code></dt>
+<dd>Return all apps compatible on Firefox for Android tablets</dd>
+<dt><code>:firefoxos</code></dt>
+<dd>Return all apps compatible on Firefox OS devices</dd>
 <dt><code>:packaged</code></dt>
 <dd>Return all packaged apps</dd>
 <dt><code>:hosted</code></dt>
