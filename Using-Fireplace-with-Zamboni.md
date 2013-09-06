@@ -41,9 +41,9 @@ http {
             proxy_set_header Host $host;
         }
 
-        location /webpay/ {
+        location /mozpay/ {
             # This is an optional alias to your local Webpay server
-            # so you can process payments.
+            # so you can process payments. The /mozpay/ prefix is what we use in production.
             proxy_pass http://webpay;
             proxy_set_header Host $host;
         }
