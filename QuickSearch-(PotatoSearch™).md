@@ -41,13 +41,13 @@ From https://marketplace.firefox.com/search/ you can include any of the followin
 <dd>Return all games (e.g., <code>:cat=games</code> for Games)</dd>
 
 <dt><code>:manifest=&lt;manifest_url&gt;</code></dt>
-<dd>Filters by manifest URL. Requires an exact match and should only return a single result if a match is found.</dd>
+<dd>Filters by manifest URL; this requires an exact match and should only return a single result if a match is found</dd>
 
 <dt><code>:pro=&lt;profile&gt;</code></dt>
-<dd>Filters by a [feature profile](http://firefox-marketplace-api.readthedocs.org/en/latest/topics/search.html#feature-profile-label), which describes the features to filter by.</dd>
+<dd>Filters by a <a href="http://firefox-marketplace-api.readthedocs.org/en/latest/topics/search.html#feature-profile-label">feature profile</a>, which describes the features to filter by</dd>
 
 <dt><code>:sort=&lt;field(,field,...)?&gt;</code></dt>
-<dd>Sort by one or more fields: <code>downloads</code>, <code>rating</code>, <code>price</code>, <code>created</code>, separated by commas (e.g., <code>:sort=downloads</code> or <code>:sort=downloads,price</code>. Sorts by relevance by default.</dd>
+<dd>Sort by one or more fields: <code>downloads</code>, <code>rating</code>, <code>price</code>, <code>created</code>, separated by commas (e.g., <code>:sort=downloads</code> or <code>:sort=downloads,price</code>; sorts by relevance by default</dd>
 
 <dt><code>:popular</code></dt>
 <dd>Alias for <code>:sort=downloads</code></dd>
