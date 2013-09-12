@@ -46,6 +46,12 @@ From https://marketplace.firefox.com/search/ you can include any of the followin
 <dt><code>:pro=&lt;profile&gt;</code></dt>
 <dd>Filters by a <a href="http://firefox-marketplace-api.readthedocs.org/en/latest/topics/search.html#feature-profile-label">feature profile</a>, which describes the features to filter by</dd>
 
+<dt><code>:languages=&lt;language(,language,...)&gt;</code></dt>
+<dd>Filters apps by a supported language; language codes should be provided in ISO 639-1 format, using a comma-separated list if supplying multiple languages</dd>
+
+<dt><code>:language=&lt;language(,language,...)&gt;</code> <code>:lang=&lt;language(,language,...)&gt;</code> <code>:langs=&lt;language(,language,...)&gt;</code></dt>
+<dd>Alias for <code>:languages=&lt;language(,language,...)&gt;</code></dd>
+
 <dt><code>:sort=&lt;field(,field,...)?&gt;</code></dt>
 <dd>Sort by one or more fields: <code>downloads</code>, <code>rating</code>, <code>price</code>, <code>created</code>, separated by commas (e.g., <code>:sort=downloads</code> or <code>:sort=downloads,price</code>; sorts by relevance by default</dd>
 
