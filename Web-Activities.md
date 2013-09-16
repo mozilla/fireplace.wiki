@@ -6,10 +6,21 @@ The Marketplace can interact with outside apps through Web Activities. The suppo
 
 Launch the Marketplace at an app's detail page.
 
+By slug:
+
 ```js
 var activity = new MozActivity({
   name: "marketplace-app",
   data: {slug: "the-slug-of-the-app"}
+});
+```
+
+By manifest URL:
+
+```js
+var activity = new MozActivity({
+  name: "marketplace-app",
+  data: {manifest_url: "http://the-domain-of-the-app/manifest.webapp"}
 });
 ```
 
