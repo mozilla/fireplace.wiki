@@ -11,7 +11,7 @@ By slug:
 ```js
 var activity = new MozActivity({
   name: "marketplace-app",
-  data: {slug: "the-slug-of-the-app", src: "my-website"}
+  data: {slug: "the-slug-of-the-app", src: "the-name-of-the-referrer"}
 });
 ```
 
