@@ -52,6 +52,9 @@ From https://marketplace.firefox.com/search/ you can include any of the followin
 <dt><code>:language=&lt;language(,language,...)&gt;</code> <code>:lang=&lt;language(,language,...)&gt;</code> <code>:langs=&lt;language(,language,...)&gt;</code></dt>
 <dd>Alias for <code>:languages=&lt;language(,language,...)&gt;</code></dd>
 
+<dt><code>:region=&lt;region&gt;</code></dt>
+<dd>Filters apps by a supported region; region code should be provided in ISO 3166 format (e.g., <code>pl</code>)</dd>
+
 <dt><code>:sort=&lt;field(,field,...)?&gt;</code></dt>
 <dd>Sort by one or more fields: <code>downloads</code>, <code>rating</code>, <code>price</code>, <code>created</code>, separated by commas (e.g., <code>:sort=downloads</code> or <code>:sort=downloads,price</code>; sorts by relevance by default</dd>
 
