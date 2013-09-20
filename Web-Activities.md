@@ -11,7 +11,7 @@ By slug:
 ```js
 var activity = new MozActivity({
   name: "marketplace-app",
-  data: {slug: "the-slug-of-the-app"}
+  data: {slug: "the-slug-of-the-app", src: "my-website"}
 });
 ```
 
@@ -20,7 +20,7 @@ By manifest URL:
 ```js
 var activity = new MozActivity({
   name: "marketplace-app",
-  data: {manifest_url: "http://the-domain-of-the-app/manifest.webapp"}
+  data: {manifest_url: "http://the-domain-of-the-app/manifest.webapp", src: "e.me"}
 });
 ```
 
