@@ -16,11 +16,14 @@ From https://marketplace.firefox.com/search/ you can include any of the followin
 <dt><code>:firefoxos</code></dt>
 <dd>Return all apps compatible on Firefox OS devices</dd>
 
+<dt><code>:hosted</code></dt>
+<dd>Return all hosted apps</dd>
+
 <dt><code>:packaged</code></dt>
 <dd>Return all packaged apps</dd>
 
-<dt><code>:hosted</code></dt>
-<dd>Return all hosted apps</dd>
+<dt><code>:privileged</code></dt>
+<dd>Return all privileged packaged apps</dd>
 
 <dt><code>:free</code></dt>
 <dd>Return all free apps</dd>
