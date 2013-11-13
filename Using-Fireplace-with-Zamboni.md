@@ -86,7 +86,7 @@ http {
 
 Alternatively, route your media to different hosts in each application. For example, in zamboni set:
 
-```
+```python
 MEDIA_URL = 'http://z.static.mozilla.dev/media/'
 ```
 
@@ -98,7 +98,7 @@ Alter /etc/hosts to route that to your machine:
 
 Your nginx config becomes much simpler:
 
-```
+```nginx
     server {
         server_name z.static.mozilla.dev;
         location / {
