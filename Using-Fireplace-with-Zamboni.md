@@ -81,3 +81,30 @@ http {
 }
 
 ```
+
+## Alternative plan
+
+Alternatively, route your media to different hosts in each application. For example, in zamboni set:
+
+```
+MEDIA_URL = 'http://z.static.mozilla.dev/media/'
+```
+
+Alter /etc/hosts to route that to your machine:
+
+```
+127.0.0.1       z.static.mozilla.dev
+```
+
+Your nginx config becomes much simpler:
+
+```
+    server {
+        server_name z.static.mozilla.dev;
+        location / {
+           root /Users/andy/sandboxes/zamboni/;
+        }
+    }
+```
+
+Rinse and repeat for webpay and so on. You can then remove referrer detection.
