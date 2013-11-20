@@ -6,6 +6,12 @@ Searching for ``:help`` will bring up this page.
 
 <dl>
 
+<dt><code>:offline</code></dt>
+<dd>Return all apps offering graceful offline support (i.e., packaged apps and apps that have defined an `appcache_path` in their manifests)</dd>
+
+<dt><code>:online</code></dt>
+<dd>Return all apps requiring an online network connection</dd>
+
 <dt><code>:desktop</code></dt>
 <dd>Return all apps compatible on desktop</dd>
 
