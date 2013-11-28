@@ -1,7 +1,17 @@
+
 If you want to run Fireplace locally in a way that's similar to
 production, you can use [nginx](http://nginx.org/).
-This snippet is an ``nginx.conf`` example. You'll probably want to
+The following snippets are ``nginx.conf`` examples. You'll probably want to
 edit the port numbers to match your own configuration.
+
+## Example for a single host nginx config
+
+<dl>
+  <dt>Pros</dt>
+  <dd>This first snippet only requires a single host which makes testing via a mobile device on the same network easier</dd>
+<dt>Cons</dt> 
+<dd>The referer (sic) checking for media routing is more complicated and may need updates from time to time.</dd>
+</dl>
 
 Snippet:
 
@@ -54,6 +64,12 @@ http {
             proxy_set_header Host $host;
         }
 
+        # Privacy policy etc are on zamboni.
+        location /media/docs {
+            proxy_pass http://zamboni;
+            break;
+        }
+
         # Conditionally handle /users for both Zamboni and Fireplace.
         location /users {
             proxy_set_header Host $host;
@@ -82,7 +98,14 @@ http {
 
 ```
 
-## Alternative plan
+## Alternative plan 
+
+<dl>
+  <dt>Pros</dt>
+  <dd>Individual media config makes for a simpler config</dd>
+<dt>Cons</dt> 
+<dd>Requires configuraiton of multiple hostnames to point at the development environment ip.</dd>
+</dl>
 
 Alternatively, route your media to different hosts in each application. For example, in zamboni set:
 
