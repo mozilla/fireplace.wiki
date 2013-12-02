@@ -4,3 +4,13 @@
 4. If the language is regionally-specific (e.g. `xx-YY` instead of just `xx`), update [the expander](https://github.com/mozilla/fireplace/blob/master/hearth/media/js/l10n.js#L13) as well and upstream that to Commonplace.
 5. If legal documents have been written, update [the list of legal doc translations](https://github.com/mozilla/fireplace/blob/master/hearth/media/js/marketplace.js#L75).
 6. Update the list of legal doc translations in the Webpay code (I have no idea where that lives).
+7. Update the manifests:
+ a. In [yulelog](https://github.com/mozilla/fireplace/blob/master/yulelog/manifest.webapp#L23)
+ b. In [fireplace](https://github.com/mozilla/fireplace/blob/master/hearth/manifest.webapp#L22)
+
+## Yule Log
+
+When translations become available:
+
+1. Update [the list of locales](https://github.com/mozilla/fireplace/blob/master/yulelog/main.js#L110)
+2. Update [the translations](https://github.com/mozilla/fireplace/blob/master/yulelog/main.js#L136)
