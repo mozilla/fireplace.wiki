@@ -5,8 +5,8 @@
 5. If legal documents have been written, update [the list of legal doc translations](https://github.com/mozilla/fireplace/blob/master/hearth/media/js/marketplace.js#L75).
 6. Update the list of legal doc translations in the Webpay code (I have no idea where that lives).
 7. Update the manifests:
- a. In [yulelog](https://github.com/mozilla/fireplace/blob/master/yulelog/manifest.webapp#L23)
- b. In [fireplace](https://github.com/mozilla/fireplace/blob/master/hearth/manifest.webapp#L22)
+ 1. In [yulelog](https://github.com/mozilla/fireplace/blob/master/yulelog/manifest.webapp#L23)
+ 2. In [fireplace](https://github.com/mozilla/fireplace/blob/master/hearth/manifest.webapp#L22)
 
 ## Yule Log
 
