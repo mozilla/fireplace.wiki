@@ -67,12 +67,12 @@ Searching for ``:help`` will bring up this page.
 <dd>Filters apps by a supported region; region code should be provided in ISO 3166 format (e.g., <code>pl</code>)</dd>
 
 <dt><code>:sort=&lt;field(,field,...)?&gt;</code></dt>
-<dd>Sort by one or more fields: <code>downloads</code>, <code>rating</code>, <code>price</code>, <code>created</code>, separated by commas (e.g., <code>:sort=downloads</code> or <code>:sort=downloads,price</code>; sorts by relevance by default</dd>
+<dd>Sort by one or more fields: <code>downloads</code>, <code>rating</code>, <code>price</code>, <code>reviewed</code>, separated by commas (e.g., <code>:sort=downloads</code> or <code>:sort=downloads,price</code>; sorts by relevance by default</dd>
 
 <dt><code>:popular</code></dt>
 <dd>Alias for <code>:sort=downloads</code></dd>
 
 <dt><code>:new</code></dt>
-<dd>Alias for <code>:sort=created</code></dd>
+<dd>Alias for <code>:sort=reviewed</code></dd>
 
 </dl>
