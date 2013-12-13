@@ -1,4 +1,3 @@
-
 If you want to run Fireplace locally in a way that's similar to
 production, you can use [nginx](http://nginx.org/).
 The following snippets are ``nginx.conf`` examples. You'll probably want to
@@ -104,7 +103,7 @@ http {
   <dt>Pros</dt>
   <dd>Individual media config makes for a simpler config</dd>
 <dt>Cons</dt> 
-<dd>Requires configuraiton of multiple hostnames to point at the development environment ip.</dd>
+<dd>Requires configuration of multiple hostnames to point at the development environment ip.</dd>
 </dl>
 
 Alternatively, route your media to different hosts in each application. For example, in zamboni set:
