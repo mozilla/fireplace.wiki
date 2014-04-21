@@ -53,7 +53,7 @@ make log
 4. Click "Push to public" button.
 5. In comments enter a short message (e.g., "OK").
 
-# Upload new patch to Gaia
+# Update preloaded Marketplace in Firefox OS' Gaia
 1. Check out mozilla-b2g/gaia
 2. Check out a new branch
 3. `curl 'https://marketplace.firefox.com/packaged.webapp'`
