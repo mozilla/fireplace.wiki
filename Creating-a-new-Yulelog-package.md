@@ -77,5 +77,5 @@ make log
 15. Click the "paste text as attachment"
 16. For the "File" field, paste the link to the pull request (e.g., `https://github.com/mozilla-b2g/gaia/pull/17839`)
 17. For the "Description" field, paste the PR name (e.g., `Fix MCC/MNC dual SIM detection in Marketplace app`)
-18. Under "Flags:", request `review` `?` `:julienw` (or `:fabrice or someone else on the Gaia team)
+18. Under "Flags:", request `review` `?` `:julienw` (or `:fabrice` or someone else on the Gaia team)
 19. You're done!
