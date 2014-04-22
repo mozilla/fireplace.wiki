@@ -58,7 +58,7 @@ make log
 2. Check out a new branch
 3. `curl 'https://marketplace.firefox.com/packaged.webapp'`
 4. Copy the `package_path` (e.g., `https://marketplace.firefox.com/downloads/file/251994/marketplace-20140331214114.zip`)
-5. `cd external-apps/marketplace.firefox.com`
+5. `cd apps/marketplace.firefox.com`
 6. `rm application.zip`
 7. `curl 'https://marketplace.firefox.com/downloads/file/251994/marketplace-20140331214114.zip' > application.zip`
 8. `curl 'https://marketplace.firefox.com/packaged.webapp' -I`
