@@ -40,7 +40,7 @@ make package_prod
 # Update preloaded Marketplace in Firefox OS' Gaia
 1. Check out mozilla-b2g/gaia
 2. Check out a new branch
-3. `curl 'https://marketplace.firefox.com/packaged-marketplace.webapp'`
+3. `curl 'https://marketplace.firefox.com/marketplace-package.webapp'`
 4. Copy the `package_path` (e.g., `https://marketplace.firefox.com/downloads/file/251994/marketplace-20140331214114.zip`)
 5. `cd external-apps/marketplace.firefox.com`
 6. `rm application.zip`
