@@ -45,7 +45,7 @@ make package_prod
 5. `cd apps/marketplace.firefox.com`
 6. `rm application.zip`
 7. `curl 'https://marketplace.firefox.com/downloads/file/251994/marketplace-20140331214114.zip' > application.zip`
-8. `curl 'https://marketplace.firefox.com/packaged.webapp' -I`
+8. `curl 'https://marketplace.firefox.com/marketplace-package.webapp' -I`
 9. Copy the manifest's `ETag` header (e.g., `"a10ca98addc3785e92ead363281c425bd7114b84a4162f50096593b76a7ac2c3"`)
 10. `curl 'https://marketplace.firefox.com/downloads/file/251994/marketplace-20140331214114.zip'`
 11. Copy the package's `ETag` header (e.g., `"bf5f4736daffaf7982c872efc4beb38f440d5d84a6fb3f82c5d434cca6abd4d5"`)
