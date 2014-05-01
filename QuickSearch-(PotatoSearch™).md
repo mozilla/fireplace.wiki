@@ -75,4 +75,7 @@ Searching for ``:help`` will bring up this page.
 <dt><code>:new</code></dt>
 <dd>Alias for <code>:sort=reviewed</code></dd>
 
+<dt><code>:tarako</code></dt>
+<dd>Only return apps available on the Tarako device.</dd>
+
 </dl>
