@@ -79,3 +79,21 @@ Searching for ``:help`` will bring up this page.
 <dd>Only return apps available on the Tarako device.</dd>
 
 </dl>
+
+
+# Navigation
+
+Some views can be navigated to via the search box.
+
+* `:categories`
+* `:debug`
+* `:debug_features`
+* `:feedback`
+* `:homepage`
+* `:new_apps`
+* `:newsletter`
+* `:popular_apps`
+* `:privacy`
+* `:recommended`
+* `:settings`
+* `:terms`
