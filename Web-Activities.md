@@ -1,4 +1,4 @@
-The Marketplace can interact with outside apps through Web Activities. The supported activities are documented below:
+The Marketplace can interact with outside apps through [Web Activities](https://developer.mozilla.org/en-US/docs/Web/API/Web_Activities). The supported activities are documented below:
 
 # Supported Web Activities
 
