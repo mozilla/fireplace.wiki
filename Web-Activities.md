@@ -56,3 +56,27 @@ var activity = new MozActivity({
   data: {query: "the search query"}
 });
 ```
+
+## marketplace-addon
+
+Launch the Marketplace at an addon's detail page.
+
+By slug:
+
+```js
+var activity = new MozActivity({
+  name: "marketplace-addon",
+  data: {slug: "the-slug-of-the-addon", src: "the-name-of-the-referrer"}
+});
+
+## marketplace-website
+
+Launch the Marketplace at an website's detail page.
+
+By id:
+
+```js
+var activity = new MozActivity({
+  name: "marketplace-website",
+  data: {id: 4815162342, src: "the-name-of-the-referrer"}
+});
